@@ -1,3 +1,7 @@
 # Roadmap
 
-- [x] test
+- [x] UI
+- [ ] sign up
+- [ ] sign in
+- [ ] add passwords
+- [ ] delete passwords
