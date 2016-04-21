@@ -1,10 +1,11 @@
 # Roadmap
 
 - [x] UI
-- [ ] sign up 
-- [ ] sign in (by the 8th)
-- [ ] add passwords
-- [ ] delete passwords (by the 12th)
+- [x] sign up 
+- [x] sign in
+- [x] add passwords
+- [x] delete passwords
+- [x] display accounts with passwords
 
 ## Afterwards
 
