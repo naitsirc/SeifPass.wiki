@@ -7,6 +7,6 @@
 - [x] delete passwords
 - [x] display accounts with passwords
 
-## Afterwards
+## Future
 
-- [ ] update entire db by requesting k' from seif service (by the 15th) 
+- [ ] update entire db by requesting k' from seif service
